@@ -1,0 +1,82 @@
+/* ---------- Tab bar height (adjust these two) ---------- */
+:root {
+  --tab-min-height: 24px !important;   /* height of a tab */
+  --tab-margin-block: 2px !important;  /* space above and below */
+}
+
+/* ---------- Tab size ---------- */
+.tabbrowser-tab {
+  min-width: 10px !important;
+}
+
+/* Fully hide inactive tabs in collapsed groups */
+tab-group[collapsed] .tabbrowser-tab:not([selected], [visuallyselected], [multiselected], [soundplaying]) {
+/*tab-group[collapsed] .tabbrowser-tab:not([selected], [visuallyselected], [multiselected]) { */
+  display: none !important;
+}
+
+/* ---------- Tab content ---------- */
+.tab-content {
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  padding-left: 3px !important;
+  min-width: 0;
+}
+
+.tab-label {
+  max-width: calc(100% - 25px) !important;
+  overflow: hidden !important;
+}
+
+.tab-icon-image {
+  opacity: 1 !important;
+}
+
+.tab-icon-overlay {
+  pointer-events: none;
+}
+
+/* Audio icon: on the left, not clickable */
+.tabbrowser-tab .tab-audio-icon {
+  order: -1 !important;
+  margin-left: 5px !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+
+/* Close button: stays clickable above the audio icon */
+.tab-close-button {
+  position: relative;
+  left: -20px;
+  z-index: 2 !important;
+  pointer-events: auto !important;
+}
+
+/* ---------- Buttons ---------- */
+#alltabs-button {
+  display: none !important;
+}
+
+/* Divider tabs: any tab titled "sep" */
+.tabbrowser-tab[label="sep"] {
+  min-width: 12px !important;
+  max-width: 12px !important;
+}
+.tabbrowser-tab[label="sep"] .tab-content {
+  display: none !important;
+}
+.tabbrowser-tab[label="sep"]::after {
+  content: "";
+  align-self: center;
+  margin-inline: auto;
+  height: 70%;
+  /*border-inline-start: 2px solid currentColor; */
+  border-inline-start: 2px solid #1d92b9 !important;
+}
+
+/* Highlight the tab that's playing sound */
+.tabbrowser-tab[soundplaying] .tab-background {
+  background-color: #1d92b9 !important;
+  outline: 2px solid #1d92b9 !important;
+}

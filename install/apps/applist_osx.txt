@@ -1,0 +1,64 @@
+brew
+bash-completion@2         Programmable completion for Bash 4.2+
+blueutil                  Get/set bluetooth power and discoverable state
+ccat                      Like cat but displays content with syntax highlighting
+cmake                     Cross-platform make
+coreutils                 GNU File, Shell, and Text utilities
+duti                      Select default apps for documents and URL schemes on macOS
+ffmpeg                    Play, record, convert, and stream select audio and video codecs
+gh                        GitHub command-line tool
+git                       Distributed revision control system
+git-delta                 Syntax-highlighting pager for git and diff output
+go                        Open source programming language to build simple/reliable/efficient software
+highlight                 Convert source code to formatted text with syntax highlighting
+httrack                   Website copier/offline browser
+hub                       Add GitHub support to git on the command-line
+imagemagick               Tools and libraries to manipulate images in select formats
+img2pdf                   Convert images to PDF via direct JPEG inclusion
+jpeg-xl                   New file format for still image compression
+just                      Handy way to save and run project-specific commands
+lftp                      Sophisticated file transfer program
+libmagic                  Implementation of the file(1) command
+libzip                    C library for reading, creating, and modifying zip archives
+make                      Utility for directing compilation
+openjdk                   Development kit for the Java programming language
+opusfile                  API for decoding and seeking in .opus files
+pandoc                    Swiss-army knife of markup format conversion
+podman-compose            Alternative to docker-compose using podman
+poppler                   PDF rendering library (based on the xpdf-3.0 code base)
+tesseract                 OCR (Optical Character Recognition) engine
+tlrc                      Official tldr client written in Rust
+tree                      Display directories as trees (with optional color/HTML output)
+unbound                   Validating, recursive, caching DNS resolver
+uv                        Extremely fast Python package installer and resolver, written in Rust
+vim                       Vi 'workalike' with many additional features
+wget                      Internet file retriever
+wireshark                 Network analyzer and capture tool - without graphical user interface
+xdelta                    Binary diff, differential compression tools
+yt-dlp                    Feature-rich command-line audio/video downloader
+alfred                    Application launcher and productivity software
+android-file-transfer     Transfer files from and to an Android smartphone
+appcleaner                Application uninstaller
+basictex                  Compact TeX distribution as alternative to the full TeX Live / MacTeX
+battle-net                Online gaming platform
+connectiq                 Build wearable experiences for Garmin devices and sensors with ConnectIQ SDK
+discord                   Voice and text chat software
+dropbox                   Client for the Dropbox cloud storage service
+firefox                   Web browser
+garmin-express            Update maps and software, sync with Garmin Connect and register your device
+iterm2                    Terminal emulator as alternative to Apple's Terminal app
+keepassxc                 Password manager app
+librewolf                 Web browser
+localsend                 Open-source cross-platform alternative to AirDrop
+moonlight                 GameStream client
+multipatch                File patching utility
+notable                   No description
+openemu                   Retro video game emulation
+qlmarkdown                Quick Look generator for Markdown files
+qlstephenswift            Quick Look plugin app
+rar                       Archive manager for data compression and backups
+shiftit                   No description
+spotify                   Music streaming service
+steam                     Video game digital distribution service
+syntax-highlight          Quicklook extension for source files
+visual-studio-code        Open-source code editor
